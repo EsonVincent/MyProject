@@ -1,0 +1,50 @@
+<view class="app-container">
+  <view class="section-title">财务健康诊断（示意）</view>
+  <view class="subtitle">手动录入你的资产与负债，系统将为你生成简单的财务概览与健康评分。</view>
+
+  <view class="card">
+    <view class="card-title">资产录入</view>
+    <view class="card-desc">资产名称</view>
+    <input placeholder="如：工资卡、余额宝、理财A款" placeholder-class="input-ph" />
+    <view class="card-desc" style="margin-top: 16rpx;">金额（元）</view>
+    <input type="number" placeholder="请输入金额" placeholder-class="input-ph" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">负债录入</view>
+    <view class="card-desc">负债名称</view>
+    <input placeholder="如：房贷、车贷、消费贷" placeholder-class="input-ph" />
+    <view class="card-desc" style="margin-top: 16rpx;">剩余金额（元）</view>
+    <input type="number" placeholder="请输入金额" placeholder-class="input-ph" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">本月财务概览（示例数据）</view>
+    <view class="info-row">
+      <text class="info-label">总资产</text>
+      <text class="info-value">350,000 元</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">总负债</text>
+      <text class="info-value">180,000 元</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">净资产</text>
+      <text class="info-value">170,000 元</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">负债收入比</text>
+      <text class="info-value">45%</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">财务健康评分（示意）</view>
+    <view style="font-size: 40rpx; font-weight: 700; margin: 12rpx 0;">78 / 100</view>
+    <view class="card-desc">
+      你已经拥有约 4 个月的应急资金，整体杠杆水平可控。建议逐步增加流动性较好的短期理财，提升闲置资金利用率。
+    </view>
+    <view class="hint">评分仅为模型测算结果，不构成任何形式的投资或信贷建议。</view>
+  </view>
+</view>
+

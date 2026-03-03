@@ -1,0 +1,49 @@
+<view class="app-container">
+  <view class="section-title">智能产品解读</view>
+  <view class="subtitle">上传银行理财说明书（PDF / 图片），AI 帮你提取关键要素并生成通俗摘要。</view>
+
+  <view class="card">
+    <view style="border-radius: 24rpx; border: 2rpx dashed #6b7280; padding: 40rpx 24rpx; text-align: center; color: #9ca3af; font-size: 26rpx;">
+      点击选择 PDF / 图片（示意）
+    </view>
+    <button class="btn btn-primary" style="margin-top: 24rpx;">解析一份示例说明书</button>
+    <view class="hint">解析失败时，将引导你手动补充关键信息，并可一键反馈。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">产品要素摘要（示例）</view>
+    <view class="info-row">
+      <text class="info-label">产品名称</text>
+      <text class="info-value">稳健增盈理财A款</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">产品类型</text>
+      <text class="info-value">固定收益类</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">业绩比较基准</text>
+      <text class="info-value">3.5% ~ 4.2%</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">锁定期 / 期限</text>
+      <text class="info-value">365天（锁定期180天）</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">风险等级</text>
+      <text class="info-value">PR3 中风险</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">三分钟读懂（示例）</view>
+    <view class="card-desc" style="margin-bottom: 16rpx;">
+      适合风险承受能力中等、资金一年内无需大额动用的用户，以稳健增值为主要目标。
+    </view>
+    <view class="section-title" style="font-size: 28rpx; margin-top: 8rpx;">需要特别注意的风险</view>
+    <view class="card-desc">· 本产品不承诺保本保收益，存在本金亏损可能。</view>
+    <view class="card-desc">· 产品收益与市场利率、投资标的信用状况相关。</view>
+    <view class="card-desc">· 提前赎回可能导致实际收益低于预期。</view>
+    <button class="btn btn-secondary" style="margin-top: 20rpx;">听不懂？点这里解释专业术语</button>
+  </view>
+</view>
+

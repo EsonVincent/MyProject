@@ -1,0 +1,26 @@
+<view class="app-container">
+  <view class="hero">
+    <view class="hero-title">口袋里的理财专家</view>
+    <view class="hero-sub">用 AI 帮你看懂、会选、敢买理财产品。</view>
+    <view class="hero-actions">
+      <button class="btn btn-primary" bindtap="goInsight">上传说明书 · 智能解读</button>
+      <button class="btn btn-secondary" bindtap="goAdvisor">开始风险测评</button>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">智能产品解读</view>
+    <view class="card-desc">PDF / 图片一键上传，三分钟读懂复杂说明书。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">AI 理财顾问</view>
+    <view class="card-desc">基于风险测评，为你推荐千人千面的理财组合。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">财务健康诊断</view>
+    <view class="card-desc">资产与负债一站式视图，给出财务健康评分与建议。</view>
+  </view>
+</view>
+

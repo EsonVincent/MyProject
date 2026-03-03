@@ -1,0 +1,66 @@
+<view class="app-container">
+  <view class="section-title">AI 理财顾问</view>
+
+  <view class="card">
+    <view class="card-title">风险测评（互动问答）</view>
+    <view class="subtitle">通过 2~3 分钟的情景问答，刻画你的风险承受能力与投资偏好。</view>
+
+    <view>
+      <view class="card-desc">1. 你的投资经验大约有多久？</view>
+      <view class="chip-row">
+        <view class="chip">几乎没有</view>
+        <view class="chip">1~3年</view>
+        <view class="chip">3年以上</view>
+      </view>
+    </view>
+
+    <view style="margin-top: 16rpx;">
+      <view class="card-desc">2. 如果你投资的产品浮亏 10%，你会怎么做？</view>
+      <view class="chip-row">
+        <view class="chip">立即卖出止损</view>
+        <view class="chip">继续持有观察</view>
+        <view class="chip">逢低补仓</view>
+      </view>
+    </view>
+
+    <view style="margin-top: 16rpx;">
+      <view class="card-desc">3. 你更看重哪一点？</view>
+      <view class="chip-row">
+        <view class="chip">本金安全</view>
+        <view class="chip">稳健增值</view>
+        <view class="chip">获取更高收益</view>
+      </view>
+    </view>
+
+    <button class="btn btn-primary" style="margin-top: 24rpx;">生成我的风险等级（示意）</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">测评结果与资产建议（示例）</view>
+    <view class="card-desc">风险等级：PR3 · 投资者画像：成长探险家</view>
+    <view class="card-desc" style="margin-top: 8rpx;">
+      推荐资产配置：现金类 20% · 银行理财 50% · 债券/混合基金 30%
+    </view>
+    <view class="hint">
+      以上结果不构成投资建议。如你的收入情况、负债水平发生较大变化，请重新测评。
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">匹配的理财产品（示例）</view>
+    <view class="info-row">
+      <text class="info-label">稳健增盈理财A</text>
+      <text class="info-value">90天 · 3.2%~3.8% · PR2</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">成长稳健组合B</text>
+      <text class="info-value">365天 · 4.0%~5.2% · PR3</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">进取策略理财C</text>
+      <text class="info-value">730天 · 5.5%~7.0% · PR4</text>
+    </view>
+    <view class="hint">实际接入后将根据你的风险等级与偏好动态匹配。</view>
+  </view>
+</view>
+

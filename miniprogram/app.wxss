@@ -1,0 +1,135 @@
+page {
+  background: #051413;
+  color: #f9fafb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+
+.app-container {
+  padding: 24rpx 32rpx 40rpx;
+}
+
+.hero {
+  background: #051413;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  border: 1rpx solid #0d5c55;
+  margin-bottom: 32rpx;
+}
+
+.hero-title {
+  font-size: 36rpx;
+  font-weight: 700;
+}
+
+.hero-sub {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #9ca3af;
+}
+
+.hero-actions {
+  margin-top: 28rpx;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  column-gap: 16rpx;
+}
+
+.btn {
+  border-radius: 999rpx;
+  padding: 18rpx 26rpx;
+  text-align: center;
+  font-size: 26rpx;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0d9488, #14b8a6);
+  color: #f9fafb;
+}
+
+.btn-secondary {
+  border: 1rpx solid #6b7280;
+  color: #e5e7eb;
+}
+
+.card {
+  background: #051413;
+  border-radius: 24rpx;
+  padding: 24rpx;
+  border: 1rpx solid #0d5c55;
+  margin-bottom: 24rpx;
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.card-desc {
+  font-size: 26rpx;
+  color: #9ca3af;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin: 24rpx 0 12rpx;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #9ca3af;
+  margin-bottom: 16rpx;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+
+.info-label {
+  color: #9ca3af;
+}
+
+.info-value {
+  margin-left: 24rpx;
+  text-align: right;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.tag {
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #6b7280;
+  font-size: 24rpx;
+  color: #e5e7eb;
+}
+
+.hint {
+  margin-top: 16rpx;
+  font-size: 22rpx;
+  color: #9ca3af;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 12rpx;
+}
+
+.chip {
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #6b7280;
+  font-size: 24rpx;
+}
+

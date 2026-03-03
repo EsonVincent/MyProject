@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/insight/insight",
+    "pages/advisor/advisor",
+    "pages/health/health",
+    "pages/planning/planning",
+    "pages/education/education"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI理财助手",
+    "navigationBarBackgroundColor": "#051413",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#051413",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
+

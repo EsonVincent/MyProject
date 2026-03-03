@@ -1,0 +1,10 @@
+{
+  "desc": "AI 理财助手小程序 sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
+

@@ -1,0 +1,15 @@
+.input-ph {
+  color: #6b7280;
+}
+
+input {
+  margin-top: 8rpx;
+  margin-bottom: 12rpx;
+  padding: 14rpx 20rpx;
+  border-radius: 20rpx;
+  border: 1rpx solid #4b5563;
+  background: #051413;
+  color: #e5e7eb;
+  font-size: 26rpx;
+}
+

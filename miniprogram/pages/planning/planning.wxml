@@ -1,0 +1,47 @@
+<view class="app-container">
+  <view class="section-title">场景化理财规划（示意）</view>
+  <view class="subtitle">选择人生目标，输入目标金额与年限，系统将给出储蓄 + 理财组合方案。</view>
+
+  <view class="card">
+    <view class="card-title">选择你的目标</view>
+    <view class="tag-list" style="margin-top: 8rpx;">
+      <view class="tag">5年后买房首付</view>
+      <view class="tag">子女教育金</view>
+      <view class="tag">退休养老</view>
+      <view class="tag">大额旅行</view>
+    </view>
+
+    <view style="margin-top: 20rpx;">
+      <view class="card-desc">目标金额（元）</view>
+      <input type="number" placeholder="例如：300000" placeholder-class="input-ph" />
+      <view class="card-desc" style="margin-top: 12rpx;">目标年限（年）</view>
+      <input type="number" placeholder="例如：5" placeholder-class="input-ph" />
+    </view>
+
+    <button class="btn btn-primary" style="margin-top: 24rpx;">生成规划方案（示意）</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">每月需投入金额（示例）</view>
+    <view style="font-size: 38rpx; font-weight: 700; margin: 12rpx 0;">约 4,800 元 / 月</view>
+    <view class="hint">按假设年化收益率 4.0% 进行复利试算，实际收益以产品表现为准。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">建议组合结构（示例）</view>
+    <view class="info-row">
+      <text class="info-label">货币基金</text>
+      <text class="info-value">20%</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">银行理财</text>
+      <text class="info-value">50%</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">债券/混合基金</text>
+      <text class="info-value">30%</text>
+    </view>
+    <view class="hint">模拟收益不代表实际收益，仅供测算参考，不构成投资建议。</view>
+  </view>
+</view>
+
