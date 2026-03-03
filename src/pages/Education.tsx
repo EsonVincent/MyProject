@@ -78,6 +78,12 @@ export default function Education() {
 
       <section className="grid-3 top-gap">
         <div className="card">
+          <h2>一分钟短视频</h2>
+          <p>产品概念解释、防骗指南等轻量内容形式。</p>
+          <div className="video-placeholder">更多短视频内容持续上线中</div>
+        </div>
+
+        <div className="card">
           <h2>互动答题</h2>
           <p>通过问答闯关赢积分，检测你的理财知识掌握情况。</p>
           <button className="btn secondary full-width">开始答题（示意）</button>
